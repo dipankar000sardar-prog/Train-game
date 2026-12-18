@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Rail & Streets",
+  "description": "3D open-world Indian action-adventure and train simulation game featuring 5 Indian cities, 5 playable trains, active TTE ticket inspections, RPF chases, Indian vehicles, cheat phone, and dynamic weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
